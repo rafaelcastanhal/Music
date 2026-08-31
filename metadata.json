@@ -1,0 +1,6 @@
+{
+  "name": "SoundPulse",
+  "description": "Tocador de música Premium estilo Spotify com letras sincronizadas em tempo real, playlists offline, podcasts, audiolivros, alta fidelidade e recomendações personalizadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
